@@ -1,0 +1,1 @@
+Copyright © - 2018 PT. Ikut Aja Indonesia All right reserved
